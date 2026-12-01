@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Preserve recorded research data byte-for-byte across platforms.
+data/paper50/*.json -text

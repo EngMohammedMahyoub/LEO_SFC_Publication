@@ -1,0 +1,212 @@
+[
+  {
+    "epoch": 0,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 82,
+    "reachable_pairs": 540,
+    "min_altitude_km": 550.0000000253767,
+    "max_altitude_km": 563.6268942304235
+  },
+  {
+    "epoch": 1,
+    "visible_by_slice": [
+      3,
+      1,
+      1,
+      1,
+      3
+    ],
+    "directed_isl_count": 86,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.018545046337,
+    "max_altitude_km": 563.6448396781357
+  },
+  {
+    "epoch": 2,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 88,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.0082246815683,
+    "max_altitude_km": 563.6504619310405
+  },
+  {
+    "epoch": 3,
+    "visible_by_slice": [
+      3,
+      2,
+      1,
+      2,
+      2
+    ],
+    "directed_isl_count": 82,
+    "reachable_pairs": 540,
+    "min_altitude_km": 550.0011924771638,
+    "max_altitude_km": 563.6255490480252
+  },
+  {
+    "epoch": 4,
+    "visible_by_slice": [
+      3,
+      1,
+      2,
+      2,
+      3
+    ],
+    "directed_isl_count": 88,
+    "reachable_pairs": 604,
+    "min_altitude_km": 550.03307703559,
+    "max_altitude_km": 563.6306410353119
+  },
+  {
+    "epoch": 5,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 82,
+    "reachable_pairs": 540,
+    "min_altitude_km": 550.0020219444381,
+    "max_altitude_km": 563.6583853402408
+  },
+  {
+    "epoch": 6,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 86,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.0064512816826,
+    "max_altitude_km": 563.6200457132561
+  },
+  {
+    "epoch": 7,
+    "visible_by_slice": [
+      3,
+      1,
+      1,
+      1,
+      3
+    ],
+    "directed_isl_count": 86,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.0229231074583,
+    "max_altitude_km": 563.6122918968126
+  },
+  {
+    "epoch": 8,
+    "visible_by_slice": [
+      3,
+      1,
+      1,
+      1,
+      3
+    ],
+    "directed_isl_count": 82,
+    "reachable_pairs": 540,
+    "min_altitude_km": 550.000000585069,
+    "max_altitude_km": 563.6621414151397
+  },
+  {
+    "epoch": 9,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 88,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.015899969262,
+    "max_altitude_km": 563.6103875662368
+  },
+  {
+    "epoch": 10,
+    "visible_by_slice": [
+      3,
+      2,
+      2,
+      2,
+      3
+    ],
+    "directed_isl_count": 86,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.0111775165284,
+    "max_altitude_km": 563.6164538953482
+  },
+  {
+    "epoch": 11,
+    "visible_by_slice": [
+      2,
+      1,
+      2,
+      1,
+      3
+    ],
+    "directed_isl_count": 84,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.0009347071853,
+    "max_altitude_km": 563.6617278761361
+  },
+  {
+    "epoch": 12,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 90,
+    "reachable_pairs": 606,
+    "min_altitude_km": 550.0295327057121,
+    "max_altitude_km": 563.6162609256049
+  },
+  {
+    "epoch": 13,
+    "visible_by_slice": [
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "directed_isl_count": 84,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.0036032935129,
+    "max_altitude_km": 563.6232649757247
+  },
+  {
+    "epoch": 14,
+    "visible_by_slice": [
+      3,
+      1,
+      1,
+      1,
+      3
+    ],
+    "directed_isl_count": 84,
+    "reachable_pairs": 572,
+    "min_altitude_km": 550.005821933643,
+    "max_altitude_km": 563.6571449742075
+  }
+]
